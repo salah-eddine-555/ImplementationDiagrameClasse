@@ -1,0 +1,16 @@
+{
+    "name": "monprojet/salah",
+    "description": "implementation diagrame de classe",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "salah"
+        }
+    ],
+    "require": {}
+}
